@@ -1,0 +1,133 @@
+/* Reset básico para remover margens padrão */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: black;
+    color: white;
+    line-height: 1.6;
+}
+
+p, a, h1, h3, h4, li, span {
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #cbd5e0;
+}
+
+header.topPage {
+    background-color: rgb(43, 76, 165);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid white;
+}
+
+header.topPage div {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    text-align: left;
+    padding-left: 3%;
+}
+
+header.topPage div {
+    font-size: 20px;
+}
+img.me {
+    height:190px; 
+    width: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-left: 22%;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    min-height: 80vh;
+}
+
+aside {
+    background-color: rgb(43, 76, 165);
+    padding: 20px;
+    border-right: 1px solid white;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+}
+
+aside nav ul {
+    list-style: none;
+    margin-top: 20px;
+    text-align: left;
+}
+
+aside nav ul li {
+    margin-bottom: 15px;
+}
+
+.content {
+    padding: 30px;
+    background-color: black;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+section h1 {
+    border-bottom: 2px solid rgb(43, 76, 165);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.social {
+    display: inline-flex; 
+    align-items: center; 
+    gap: 8px; 
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.social img {
+    width: 20px;
+    height: 20px;
+}
+
+footer {
+    background-color: rgb(43, 76, 165);
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid white;
+}
+
+address {
+    font-style: normal;
+    margin: 10px 0;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+abbr{
+    text-decoration: none;
+}
